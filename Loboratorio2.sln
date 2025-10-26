@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Laboratorio2", "Loboratorio2\Laboratorio2.dtproj", "{B6852DD0-92E6-431B-970B-2EDF4300AEA9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6852DD0-92E6-431B-970B-2EDF4300AEA9}.Development|Default.ActiveCfg = Development
+		{B6852DD0-92E6-431B-970B-2EDF4300AEA9}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F4EF12BD-002B-4701-8961-C1491FB8F508}
+	EndGlobalSection
+EndGlobal
